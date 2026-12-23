@@ -1,0 +1,115 @@
+{
+  "verdict": "PASS",
+  "statistics_ms": {
+    "print": {
+      "end_to_end_ms": {
+        "n": 30,
+        "median": 4128.113057999144,
+        "p95_nearest_rank": 4726.9136650011205
+      },
+      "observed_startup_ms": {
+        "n": 30,
+        "median": 892.2726215005241,
+        "p95_nearest_rank": 1059.4336220001423
+      },
+      "observed_execution_ms": {
+        "n": 30,
+        "median": 97.37792099986109,
+        "p95_nearest_rank": 132.44453500010422
+      },
+      "cleanup_ms": {
+        "n": 30,
+        "median": 622.1226205007042,
+        "p95_nearest_rank": 859.230371999729
+      },
+      "preflight_ms": {
+        "n": 30,
+        "median": 2399.874756999452,
+        "p95_nearest_rank": 2867.7729570008523
+      }
+    },
+    "csv": {
+      "end_to_end_ms": {
+        "n": 30,
+        "median": 4303.899199000625,
+        "p95_nearest_rank": 4696.82622900109
+      },
+      "observed_startup_ms": {
+        "n": 30,
+        "median": 898.3766769997601,
+        "p95_nearest_rank": 1091.094282000995
+      },
+      "observed_execution_ms": {
+        "n": 30,
+        "median": 216.39734800010046,
+        "p95_nearest_rank": 253.18308799978695
+      },
+      "cleanup_ms": {
+        "n": 30,
+        "median": 647.7689305002059,
+        "p95_nearest_rank": 783.6590850001812
+      },
+      "preflight_ms": {
+        "n": 30,
+        "median": 2431.5099379991807,
+        "p95_nearest_rank": 2800.8426430005784
+      }
+    }
+  },
+  "failed_attempts": 0,
+  "blocked_attempts": 0,
+  "percentile_method": "nearest rank ceil(0.95*n); n=30 selects sorted value 29",
+  "fixtures_unchanged": true,
+  "first_observations": [
+    {
+      "workload": "print",
+      "stage": "first",
+      "index": 0,
+      "verdict": "PASS",
+      "metrics_ms": {
+        "cleanup_ms": 915.5936509996536,
+        "end_to_end_ms": 5102.7961500003585,
+        "observed_execution_ms": 93.61823899962474,
+        "observed_startup_ms": 1029.817880000337,
+        "preflight_ms": 3001.7829400003393
+      },
+      "cli_exit": 0,
+      "status": "completed",
+      "exit_code": 0,
+      "stdout": "benchmark hello\n",
+      "stderr": "BENCH_READY_V1\n",
+      "output_valid": true,
+      "cleanup_ok": true,
+      "cleanup_checks": {
+        "job_and_probe_checked": true,
+        "zero_labeled_containers": true,
+        "staging_absent": true
+      }
+    },
+    {
+      "workload": "csv",
+      "stage": "first",
+      "index": 0,
+      "verdict": "PASS",
+      "metrics_ms": {
+        "cleanup_ms": 607.4407169999176,
+        "end_to_end_ms": 4241.19973300003,
+        "observed_execution_ms": 195.2430790006474,
+        "observed_startup_ms": 1042.4044679984945,
+        "preflight_ms": 2349.197309000374
+      },
+      "cli_exit": 0,
+      "status": "completed",
+      "exit_code": 0,
+      "stdout": "{\"books\": 2, \"tools\": 1}\n",
+      "stderr": "BENCH_READY_V1\n",
+      "output_valid": true,
+      "cleanup_ok": true,
+      "cleanup_checks": {
+        "job_and_probe_checked": true,
+        "zero_labeled_containers": true,
+        "staging_absent": true
+      }
+    }
+  ]
+}

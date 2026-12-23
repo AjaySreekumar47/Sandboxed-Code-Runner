@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "verified_source_commit": "88e0ac215915dadddcd1a1c5ff19d8dd0057b5e5",
+  "image_digest": "python@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14",
+  "verdict": "PASS",
+  "scope": "Conventional QEMU/WHPX Ubuntu VM live release verification; supplementary same-source WSL benchmarks.",
+  "vm": {
+    "local_tests": {
+      "passed": 31,
+      "failed": 0,
+      "fresh_checkout_runs": 2
+    },
+    "initial_preflight": "PASS",
+    "csv_demo": "PASS",
+    "additional_consecutive_preflights": {
+      "passed": 10,
+      "failed": 0,
+      "cleanup_verified_each": true
+    },
+    "acceptance_checks": {
+      "P1-01": "PASS",
+      "P1-02": "PASS",
+      "P1-03": "PASS",
+      "P1-04": "PASS",
+      "P1-05": "PASS",
+      "P1-06": "PASS",
+      "P2-01": "PASS",
+      "P2-02": "PASS",
+      "P2-03": "PASS",
+      "P2-04": "PASS",
+      "P3-01": "PASS",
+      "P3-02": "PASS",
+      "P3-03": "PASS",
+      "P4-01": "PASS",
+      "P4-02": "PASS",
+      "P4-03": "PASS"
+    },
+    "complete_phase3_runs_passed": 2,
+    "cleanup": {
+      "job_containers": 0,
+      "control_containers": 0,
+      "control_networks": 0,
+      "staging_paths": 0,
+      "unresolved_records_in_new_checkouts": 0
+    },
+    "fixtures_match_verified_source": true,
+    "working_trees_clean": true,
+    "kernel_stalls_detected": 0,
+    "failed_system_services": 0
+  },
+  "benchmarks": {
+    "qemu-whpx": {
+      "verdict": "PASS",
+      "total_invocations": 68,
+      "per_workload": {
+        "first": 1,
+        "warmup": 3,
+        "measured": 30
+      },
+      "failed_attempts": 0,
+      "blocked_attempts": 0,
+      "fixtures_unchanged": true,
+      "cleanup_verified_each": true
+    },
+    "wsl2": {
+      "verdict": "PASS",
+      "total_invocations": 68,
+      "per_workload": {
+        "first": 1,
+        "warmup": 3,
+        "measured": 30
+      },
+      "failed_attempts": 0,
+      "blocked_attempts": 0,
+      "fixtures_unchanged": true,
+      "cleanup_verified_each": true
+    }
+  },
+  "limitations": [
+    "The underlying cause of the earlier VirtualBox guest kernel stalls remains unresolved. The QEMU batch did not reproduce them and is not proof of a causal repair or indefinite reliability.",
+    "The WSL batch is a benchmark baseline, not a second full live-regression release gate. Environments differ; these are not controlled backend-only speed comparisons."
+  ]
+}

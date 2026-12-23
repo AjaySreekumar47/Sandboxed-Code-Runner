@@ -1,0 +1,61 @@
+{
+  "backend": "vm",
+  "candidate_commit": "88e0ac215915dadddcd1a1c5ff19d8dd0057b5e5",
+  "image_digest": "python@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14",
+  "fixture_files": {
+    "fixtures/benchmark/print_line.py": {
+      "sha256": "49d870a214bb97629c3dd23350c003c25dc7a354679bf4e7b024eaab2baa7cfa",
+      "bytes": 92
+    },
+    "fixtures/benchmark/count_categories.py": {
+      "sha256": "f3c183dc2fdea0721272863758fa6cb60c1076163c411f60eae42abc884d02da",
+      "bytes": 307
+    },
+    "fixtures/orders.csv": {
+      "sha256": "7646ad7807f763913751b310d849a3f5e20fc0495c459a3f5f8f58334ada16b0",
+      "bytes": 28
+    }
+  },
+  "python": "3.12.3",
+  "engine_version": "29.10.2",
+  "engine_platform": "Docker Engine - Community",
+  "kernel": "6.8.0-163-generic",
+  "guest_cpu_count": 2,
+  "guest_memory_bytes": 2063187968,
+  "engine_cpu_count": 2,
+  "engine_memory_bytes": 2063187968,
+  "cgroup_version": "2",
+  "cgroup_driver": "systemd",
+  "security_options": [
+    "name=apparmor,profile=default",
+    "name=seccomp,profile=builtin",
+    "name=cgroupns"
+  ],
+  "effective_limits": {
+    "cpu.max": "50000 100000",
+    "memory.max": "134217728",
+    "memory.swap.max": "0",
+    "pids.max": "64"
+  },
+  "workload_order": [
+    "print",
+    "csv"
+  ],
+  "per_workload_order": [
+    "first observed invocation",
+    "3 untimed warmups",
+    "30 measured serial invocations"
+  ],
+  "timing_scope": "normal CLI with preflight, supervision and cleanup; no image installation in timing",
+  "stage_notes": "startup/execution are host-observed; startup includes staging and create. Execution ends after inspected workload exit. Cleanup ends at verified removal, before journal archiving. End-to-end includes all CLI work. Validation before preflight, metadata archive, serialization/IPC, post-sample verification and evidence writes are not named sub-stages. Warmups have no metrics in the sample data.",
+  "public_schema": 1,
+  "dataset": "qemu-whpx",
+  "working_tree_clean": true,
+  "prior_activity": "Pinned image and prerequisites installed; preflight, CSV demo, local tests, ten additional preflights, an extra Phase 3 and the full live regressions ran before this VM benchmark. Metadata inspection and an untimed trusted preflight preceded the first observation. Host workloads were not quiesced. Daemon/image caches were not reset; no cold-cache claim.",
+  "sanitization": "Numeric metrics and fixture output retained exactly. Private paths, job/container identifiers, absolute monotonic anchors and raw inventory omitted.",
+  "virtualizer": "QEMU 11.2.0 (v11.2.0-12142-g6a538989ad)",
+  "accelerator": "WHPX",
+  "allocated_memory_mib": 2048,
+  "virtual_disk_gib": 40,
+  "os": "Ubuntu Server 24.04.4 amd64"
+}
